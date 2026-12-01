@@ -10,6 +10,7 @@
 .service-tag { font-size: 11px; letter-spacing: 0.06em; color: var(--muted); text-transform: uppercase; flex-shrink: 0; }
 .service-desc { font-size: 13px; color: var(--muted); line-height: 1.6; margin-top: 6px; }
 
+.cta { border-top: none; padding-top: 0; }
 .process { margin-top: 56px; padding: 32px; background: var(--muted-bg); }
 .process-heading { font-family: var(--serif); font-size: 20px; font-weight: 400; font-style: italic; margin-bottom: 12px; }
 .process-body { font-size: 14px; color: var(--ink); line-height: 1.75; }
